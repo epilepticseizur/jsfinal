@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+        <div class="headeritem"><a href="index.html"><h2>Головна</h2></a></div>
+        <div class="headeritem"><a href="people.html"><h2>Відвідувачі</h2></a></div>
+        <div class="headeritem"><a href="cards.html"><h2>Картки</h2></a></div>
+        <div class="headeritem"><a href="stat.html"><h2>Cтатистика</h2></a></div>
+    </header>
+
+
+
+
+<div class="container">
+    <h2>відвідувачі</h2>
+
+    <input id="search" type="text" placeholder="пошук">
+
+    <div class="form">
+        <input id="name" type="text" placeholder="Name">
+        <input id="number" type="number" placeholder="+380(__)___-__-__">
+
+
+        <button id="addBtn">Додати відвідувача</button>
+    </div>
+
+    <div class="sort">
+        <label>Sort</label>
+        <select id="sort">
+            <option value="po">По алфавіту</option>
+            <option value="nepo">Не по алфавіту</option>
+        </select>
+    </div>
+
+    <h3>List</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Number</th>
+                <th>дії</th>
+            </tr>
+        </thead>
+        <tbody id="list"></tbody>
+    </table>
+</div>
+
+    <script src="people.js"></script>
+</body>
+</html>
